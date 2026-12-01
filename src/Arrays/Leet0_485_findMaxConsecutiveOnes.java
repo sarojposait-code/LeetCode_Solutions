@@ -1,6 +1,6 @@
 package Arrays;
 
-public class Leet0_485 {
+public class Leet0_485_findMaxConsecutiveOnes {
     public int findMaxConsecutiveOnes(int[] nums) {
         int count = 0;
         int maxcount = 0;
