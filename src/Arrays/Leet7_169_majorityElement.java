@@ -3,7 +3,16 @@ package Arrays;
 import java.util.HashMap;
 
 public class Leet7_169_majorityElement {
-    public int majorityElement(int[] nums) {
+    public static void main(String[] args) {
+        int[] nums = {2,2,1,1,1,2,2};
+
+        int ans1 = majorityElement(nums);
+        int ans2 = majorityElement2(nums);
+
+        System.out.println(ans1);
+        System.out.println(ans2);
+    }
+    public static int majorityElement(int[] nums) {
         HashMap<Integer, Integer> map = new HashMap<>();
 
         for (int ele : nums) {
@@ -25,9 +34,9 @@ public class Leet7_169_majorityElement {
     }
 
 
-    // methode 2 boyer moores voting algo
+    // methode 2
 
-    public int majorityElement2(int[] nums) {
+    public static int majorityElement2(int[] nums) {
         int ele = 0;
         int count = 0;
 
