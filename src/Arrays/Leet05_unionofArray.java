@@ -1,7 +1,7 @@
 package Arrays;
 import java.util.*;
 
-public class Leet5_unionofArray {
+public class Leet05_unionofArray {
     // my code
 
     public ArrayList<Integer> unionArray(int[] nums1, int[] nums2) {
