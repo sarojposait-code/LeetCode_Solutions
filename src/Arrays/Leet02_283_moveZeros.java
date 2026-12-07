@@ -1,6 +1,6 @@
 package Arrays;
 
-public class Leet2_283_moveZeros {
+public class Leet02_283_moveZeros {
     public void moveZeroes(int[] nums) {
         int i = 0, j = 0;
         while(i < nums.length){
