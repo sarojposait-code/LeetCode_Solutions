@@ -1,6 +1,6 @@
 package Arrays;
 
-public class Leet4_268_missingNo {
+public class Leet04_268_missingNo {
     public int missingNumber(int[] nums) {
         int sum = 0;
         int n = nums.length;
