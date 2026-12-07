@@ -2,7 +2,7 @@ package Arrays;
 
 import java.util.HashSet;
 
-public class Leet6_349_intersectionOfArrays {
+public class Leet06_349_intersectionOfArrays {
     public int[] intersectionArray(int[] nums1, int[] nums2) {
 
         HashSet<Integer> set = new HashSet<>();
