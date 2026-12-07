@@ -1,6 +1,6 @@
 package Arrays;
 
-public class Leet1_189_LeftRotate {
+public class Leet01_189_LeftRotate {
         public void rotate(int[] nums, int k) {
             int n = nums.length - 1;
             k %= n;
