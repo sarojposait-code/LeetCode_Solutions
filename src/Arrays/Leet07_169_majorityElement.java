@@ -2,7 +2,7 @@ package Arrays;
 
 import java.util.HashMap;
 
-public class Leet7_169_majorityElement {
+public class Leet07_169_majorityElement {
 
     public static void main(String[] args) {
         int[] nums = {2, 2, 1, 1, 1, 2, 2};
