@@ -1,6 +1,6 @@
 package Arrays;
 
-public class Leet_9_75_sortColors {
+public class Leet09_75_sortColors {
 
     // BUBBLE SORT
     public void sortColors(int[] nums) {
